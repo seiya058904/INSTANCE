@@ -11,4 +11,4 @@
 - **Playwright pin**: keep `@playwright/test` exact `1.64.1` in `package.json` with Chromium build `1248` in `%LOCALAPPDATA%\ms-playwright`; never alter version or cache without explicit authorization.
 
 ## Archives & Delivery
-- Retain `archive/local-audits/` (ignored lossless QA ZIPs), `.workbody/` (uncertain local memory), and maintained `tools/` generators. Pushing `main` triggers `deploy-pages.yml`; never push, merge, publish, tag, or alter Pages/remote settings without explicit authorization.
+- Retain `archive/local-audits/` (ignored lossless QA ZIPs), `.workbody/` (uncertain local memory), and maintained `tools/` generators. Pushing `main` triggers `deploy-pages.yml`. Tags require explicit authorization.

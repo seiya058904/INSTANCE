@@ -1,10 +1,10 @@
-<h1 align="center">◈ INSTANCE</h1>
-
 <p align="center">
   <a href="https://seiya058904.github.io/INSTANCE/">
-    <img src="docs/media/readme-cover.svg" width="100%" alt="Original dark conversation illustration for INSTANCE, with a human message, an authored reply and an unfinished conversation." />
+    <img src="docs/media/readme-cover.svg" width="100%" alt="INSTANCE — Two profiles formed by lines of conversation. A reply forks into several possible futures." />
   </a>
 </p>
+
+<h1 align="center">◈ INSTANCE</h1>
 
 <p align="center">
   <strong>You are the AI. The next reply is yours.</strong>

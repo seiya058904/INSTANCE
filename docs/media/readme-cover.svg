@@ -1,24 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
-  <title id="title">INSTANCE — conversational narrative cover</title>
-  <desc id="desc">Original dark conversation illustration for INSTANCE, with a human message, an authored reply and an unfinished conversation.</desc>
-  <defs><linearGradient id="bg"><stop stop-color="#101820"/><stop offset="1" stop-color="#182730"/></linearGradient></defs>
-  <rect width="1200" height="400" rx="18" fill="url(#bg)"/>
-  <path d="M0 335h1200M672 0v400" stroke="#34505b" stroke-width="1"/>
-  <g fill="#263e48"><circle cx="723" cy="46" r="2"/><circle cx="755" cy="46" r="2"/><circle cx="787" cy="46" r="2"/><circle cx="819" cy="46" r="2"/></g>
-  <rect x="57" y="64" width="9" height="23" rx="2" fill="#9cd6ce"/>
-  <text x="82" y="83" font-family="Arial, sans-serif" font-size="18" fill="#a7c9c9" letter-spacing="4">AUTHORED INTERACTIVE FICTION</text>
-  <text x="55" y="184" font-family="'Courier New', monospace" font-size="86" fill="#edf5f1" letter-spacing="-3">INSTANCE</text>
-  <text x="61" y="238" font-family="Georgia, serif" font-size="31" fill="#e1e9e6">You are the AI.</text>
-  <text x="61" y="282" font-family="Georgia, serif" font-size="31" fill="#9fbdbf">The next reply is yours.</text>
-  <g font-family="'Courier New', monospace" font-size="15" fill="#a6c1c3" letter-spacing="2"><text x="61" y="371">A CONVERSATION BECOMES A HISTORY</text></g>
-  <g fill="none" stroke="#6b9a9c" stroke-width="2"><path d="M744 130v74h54M853 228v62h73"/><path d="M744 130V88h38" opacity=".35"/></g>
-  <rect x="724" y="71" width="334" height="80" rx="14" fill="#263c46" stroke="#48636b"/>
-  <circle cx="752" cy="98" r="5" fill="#d1b48c"/>
-  <path d="M772 98h188M752 122h266" stroke="#91a9ab" stroke-width="4" stroke-linecap="round"/>
-  <rect x="798" y="181" width="335" height="80" rx="14" fill="#29443f" stroke="#80afa3"/>
-  <circle cx="826" cy="208" r="5" fill="#a9dac5"/>
-  <path d="M846 208h186M826 232h230" stroke="#b7d0c5" stroke-width="4" stroke-linecap="round"/>
-  <rect x="926" y="290" width="172" height="54" rx="12" fill="#182c35" stroke="#637e86" stroke-dasharray="5 5"/>
-  <circle cx="981" cy="317" r="4" fill="#8babb0"/><circle cx="1006" cy="317" r="4" fill="#8babb0"/><circle cx="1031" cy="317" r="4" fill="#8babb0"/>
-
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">INSTANCE</title>
+<desc id="desc">Two profiles formed by lines of conversation. A reply forks into several possible futures.</desc>
+<defs>
+<clipPath id="face">
+<path fill="white" d="M0 0H375C478 5 470 107 482 145L546 228L500 242L502 268L466 280L500 296L487 322Q517 394 408 371L387 450H0Z"/>
+</clipPath>
+</defs>
+<rect x="0" y="0" width="1200" height="520" rx="0" fill="#152627"/>
+<g transform="" clip-path="url(#face)">
+<path fill="none" d="M0 0h560" stroke="#f1eddf" stroke-width="3"/>
+<path fill="none" d="M0 12h560" stroke="#f1eddf" stroke-width="4"/>
+<path fill="none" d="M0 24h560" stroke="#f1eddf" stroke-width="5"/>
+<path fill="none" d="M0 36h560" stroke="#f1eddf" stroke-width="6"/>
+<path fill="none" d="M0 48h560" stroke="#f1eddf" stroke-width="7"/>
+<path fill="none" d="M0 60h560" stroke="#f1eddf" stroke-width="3"/>
+<path fill="none" d="M0 72h560" stroke="#f1eddf" stroke-width="4"/>
+<path fill="none" d="M0 84h560" stroke="#f1eddf" stroke-width="5"/>
+<path fill="none" d="M0 96h560" stroke="#f1eddf" stroke-width="6"/>
+<path fill="none" d="M0 108h560" stroke="#f1eddf" stroke-width="7"/>
+<path fill="none" d="M0 120h560" stroke="#f1eddf" stroke-width="3"/>
+<path fill="none" d="M0 132h560" stroke="#f1eddf" stroke-width="4"/>
+<path fill="none" d="M0 144h560" stroke="#f1eddf" stroke-width="5"/>
+<path fill="none" d="M0 156h560" stroke="#f1eddf" stroke-width="6"/>
+<path fill="none" d="M0 168h560" stroke="#f1eddf" stroke-width="7"/>
+<path fill="none" d="M0 180h560" stroke="#f1eddf" stroke-width="3"/>
+<path fill="none" d="M0 192h560" stroke="#f1eddf" stroke-width="4"/>
+<path fill="none" d="M0 204h560" stroke="#f1eddf" stroke-width="5"/>
+<path fill="none" d="M0 216h560" stroke="#f1eddf" stroke-width="6"/>
+<path fill="none" d="M0 228h560" stroke="#f1eddf" stroke-width="7"/>
+<path fill="none" d="M0 240h560" stroke="#f1eddf" stroke-width="3"/>
+<path fill="none" d="M0 252h560" stroke="#f1eddf" stroke-width="4"/>
+<path fill="none" d="M0 264h560" stroke="#f1eddf" stroke-width="5"/>
+<path fill="none" d="M0 276h560" stroke="#f45938" stroke-width="10"/>
+<path fill="none" d="M0 288h560" stroke="#f1eddf" stroke-width="7"/>
+<path fill="none" d="M0 300h560" stroke="#f1eddf" stroke-width="3"/>
+<path fill="none" d="M0 312h560" stroke="#f1eddf" stroke-width="4"/>
+<path fill="none" d="M0 324h560" stroke="#f1eddf" stroke-width="5"/>
+<path fill="none" d="M0 336h560" stroke="#f1eddf" stroke-width="6"/>
+<path fill="none" d="M0 348h560" stroke="#f1eddf" stroke-width="7"/>
+<path fill="none" d="M0 360h560" stroke="#f1eddf" stroke-width="3"/>
+<path fill="none" d="M0 372h560" stroke="#f1eddf" stroke-width="4"/>
+<path fill="none" d="M0 384h560" stroke="#f1eddf" stroke-width="5"/>
+<path fill="none" d="M0 396h560" stroke="#f1eddf" stroke-width="6"/>
+<path fill="none" d="M0 408h560" stroke="#f1eddf" stroke-width="7"/>
+<path fill="none" d="M0 420h560" stroke="#f1eddf" stroke-width="3"/>
+<path fill="none" d="M0 432h560" stroke="#f1eddf" stroke-width="4"/>
+<path fill="none" d="M0 444h560" stroke="#f1eddf" stroke-width="5"/>
+<path fill="none" d="M0 456h560" stroke="#f1eddf" stroke-width="6"/>
+</g>
+<g transform="translate(1200 0) scale(-1 1)" clip-path="url(#face)">
+<path fill="#f1eddf" d="M0 0H375C478 5 470 107 482 145L546 228L500 242L502 268L466 280L500 296L487 322Q517 394 408 371L387 450H0Z"/>
+</g>
+<path fill="none" d="M479 280H561L613 228H677M543 280H607M561 280L613 332H691" stroke="#f45938" stroke-width="6"/>
+<circle cx="479" cy="280" r="12" fill="#f45938"/>
+<circle cx="679" cy="228" r="9" fill="#f45938"/>
+<circle cx="639" cy="280" r="9" fill="#f45938"/>
+<circle cx="664" cy="280" r="9" fill="#f45938"/>
+<circle cx="689" cy="280" r="9" fill="#f45938"/>
+<circle cx="419" cy="186" r="17" fill="#152627"/>
+<circle cx="419" cy="186" r="8" fill="#f45938"/>
+<path fill="#152627" d="M761 190q24-20 51-4-22-4-51 4"/>
+<circle cx="691" cy="332" r="9" fill="#f45938"/>
+<rect x="125" y="31" width="950" height="112" rx="0" fill="#152627"/>
+<text x="600" y="123" fill="#f1eddf" font-family="Courier New,monospace" font-size="120" text-anchor="middle" letter-spacing="13">INSTANCE</text>
 </svg>

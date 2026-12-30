@@ -1,5 +1,5 @@
 name: Verify pull request
-# Pull requests run the unit tests, the build, 149 browser tests in four shards, and four
+# Pull requests run the unit tests, the build, 149 browser tests in six shards, and four
 # representative "full causal closeout" playthroughs (one per viewport width). The complete
 # set of 21 closeout playthroughs is the slowest part of the suite, so it runs weekly and on
 # demand (and before a release) instead of on every pull request.
@@ -40,10 +40,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {name: tests 1/4, grep_invert: 'edition4 full causal closeout', shard: '1/4'}
-          - {name: tests 2/4, grep_invert: 'edition4 full causal closeout', shard: '2/4'}
-          - {name: tests 3/4, grep_invert: 'edition4 full causal closeout', shard: '3/4'}
-          - {name: tests 4/4, grep_invert: 'edition4 full causal closeout', shard: '4/4'}
+          - {name: tests 1/6, grep_invert: 'edition4 full causal closeout', shard: '1/6'}
+          - {name: tests 2/6, grep_invert: 'edition4 full causal closeout', shard: '2/6'}
+          - {name: tests 3/6, grep_invert: 'edition4 full causal closeout', shard: '3/6'}
+          - {name: tests 4/6, grep_invert: 'edition4 full causal closeout', shard: '4/6'}
+          - {name: tests 5/6, grep_invert: 'edition4 full causal closeout', shard: '5/6'}
+          - {name: tests 6/6, grep_invert: 'edition4 full causal closeout', shard: '6/6'}
           - {name: closeout sample, grep: 'edition4 full causal closeout (peace_in_our_time 390|fortress_earth 320|machine_protectorate 1440|control_lost 768) base'}
     env:
       GREP: ${{ matrix.grep }}
@@ -86,10 +88,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {name: tests 1/4, grep_invert: 'edition4 full causal closeout', shard: '1/4'}
-          - {name: tests 2/4, grep_invert: 'edition4 full causal closeout', shard: '2/4'}
-          - {name: tests 3/4, grep_invert: 'edition4 full causal closeout', shard: '3/4'}
-          - {name: tests 4/4, grep_invert: 'edition4 full causal closeout', shard: '4/4'}
+          - {name: tests 1/6, grep_invert: 'edition4 full causal closeout', shard: '1/6'}
+          - {name: tests 2/6, grep_invert: 'edition4 full causal closeout', shard: '2/6'}
+          - {name: tests 3/6, grep_invert: 'edition4 full causal closeout', shard: '3/6'}
+          - {name: tests 4/6, grep_invert: 'edition4 full causal closeout', shard: '4/6'}
+          - {name: tests 5/6, grep_invert: 'edition4 full causal closeout', shard: '5/6'}
+          - {name: tests 6/6, grep_invert: 'edition4 full causal closeout', shard: '6/6'}
           - {name: closeout 320, grep: 'edition4 full causal closeout \S+ 320 '}
           - {name: closeout 390, grep: 'edition4 full causal closeout \S+ 390 '}
           - {name: closeout 768 and 1440, grep: 'edition4 full causal closeout \S+ (768|1440) '}
